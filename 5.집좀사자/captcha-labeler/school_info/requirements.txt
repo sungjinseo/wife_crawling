@@ -1,5 +1,5 @@
 tensorflow-cpu==2.21.0
-gradio==6.30.0
+gradio==6.32.0
 requests
 beautifulsoup4
 pillow
